@@ -1,1 +1,1 @@
-[Welcome to the MinVid wiki!](https://github.com/Ludvigaman/MinVid/wiki/How-to-install)
+[How to install](https://github.com/Ludvigaman/MinVid/wiki/How-to-install)
