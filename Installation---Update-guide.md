@@ -16,3 +16,24 @@
 5) In the MinVid folder -> Assets -> "config.json": change the "API_URL" to your API url
 6) In the MinVid-API folder -> "appsettings.json": change the "AllowedOrigin" to your MinVid / frontend url.
 7) Done, Start the sites in IIS!
+
+# Updating MinVid
+Start by downloading the release ZIP files. 
+- MinVid.ZIP (Front end)
+- MinVid-API.ZIP (Back end)
+
+**Front-end**
+1) Backup your config file (/assets/config.json)
+2) Delete all the contents from your current front-end installation folder
+3) Copy all contents from the new MinVid.ZIP file into your installation folder
+4) Put your backed up config file into the /assets folder
+5) Done
+
+**Back-end**
+1) Backup your config files (/web.config AND /appsettings.json)
+2) Stop the IIS application pool for your API site
+3) Delete all the content from the installation folder
+4) Copy all contents from the new MinVid.ZIP file into your installation folder
+5) Put your backed up config files back into the installation folder
+6) Start the application pool again
+7) Done
