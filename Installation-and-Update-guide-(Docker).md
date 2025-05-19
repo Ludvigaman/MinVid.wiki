@@ -1,4 +1,5 @@
 # Installing MinVid using Docker
+_Please note that I am completely green to Docker; this works for me, but if you find any bugs; please open an issue for it!_
 
 **Pre-requisites**
 - Docker
@@ -21,3 +22,8 @@ or on Linux:
 
 _volumes:_   
 _- /home/user/DATA:/app/data_
+
+3) open powershell and navidate (cd) to the repo root (where the docker-compose.yml file is)
+4) type "docker-compose build", then wait for it to finish
+5) type "docker-compose up" to start the solution (or start is using Docker Desktop if you wish)
+6) Done!
