@@ -23,7 +23,8 @@ or on Linux:
 _volumes:_   
 _- /home/user/DATA:/app/data_
 
-3) open powershell and navidate (cd) to the repo root (where the docker-compose.yml file is)
-4) type "docker-compose build", then wait for it to finish
-5) type "docker-compose up" to start the solution (or start is using Docker Desktop if you wish)
-6) Done!
+3) In the MinVid-API folder, change your password in the `appsettings.json` file. 
+4) open powershell and navigate (cd) to the repo root (where the docker-compose.yml file is)
+5) type "docker-compose build", then wait for it to finish
+6) type "docker-compose up" to start the solution (or start is using Docker Desktop if you wish)
+7) Done
